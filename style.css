@@ -184,11 +184,12 @@ body.dark .theme-toggle .icon-moon { display: none; }
 /* painel de marca (lado direito do hero) */
 .brandpanel {
   position: relative; overflow: hidden;
-  background: var(--brand); color: #fff;
+  background: linear-gradient(158deg, rgba(0,0,150,0.84), rgba(0,0,95,0.92)), url('img/hero-parts.jpg') center 30%/cover;
+  color: #fff;
   border-radius: calc(var(--radius) + 6px); padding: 2.6rem 2.2rem;
   box-shadow: 0 30px 60px -24px rgba(0,0,120,0.5);
 }
-body.dark .brandpanel { background: linear-gradient(150deg, #11142a, #0d0f1e); border: 1px solid var(--card-border); box-shadow: var(--shadow-hover); }
+body.dark .brandpanel { background: linear-gradient(158deg, rgba(10,12,34,0.8), rgba(8,10,22,0.93)), url('img/hero-parts.jpg') center 30%/cover; border: 1px solid var(--card-border); box-shadow: var(--shadow-hover); }
 .brandpanel__stripe { position: absolute; right: -60px; top: -60px; width: 220px; height: 220px; border-radius: 50%; background: rgba(255,255,255,0.06); }
 .brandpanel__logo { height: 62px; width: auto; margin-bottom: 1.2rem; position: relative; }
 .brandpanel__slogan { font-family: var(--font-display); font-weight: 600; font-size: 1.35rem; margin-bottom: 1.6rem; position: relative; }
@@ -228,9 +229,14 @@ body.dark .brandpanel { background: linear-gradient(150deg, #11142a, #0d0f1e); b
 
 /* categorias */
 .cat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
-.cat-card { position: relative; background: var(--card); border: 1px solid var(--card-border); border-radius: var(--radius); padding: 1.5rem; box-shadow: var(--shadow); transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition); }
+.cat-card { position: relative; background: var(--card); border: 1px solid var(--card-border); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition); }
 .cat-card:hover { transform: translateY(-4px); border-color: var(--accent-border); box-shadow: var(--shadow-hover); }
-.cat-card__icon { width: 50px; height: 50px; border-radius: 12px; background: var(--accent-soft); display: grid; place-items: center; margin-bottom: 1rem; }
+.cat-card__media { position: relative; height: 148px; overflow: hidden; background: var(--bg2); }
+.cat-card__media img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.55s ease; }
+.cat-card:hover .cat-card__media img { transform: scale(1.06); }
+.cat-card__media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,80,0.34), rgba(0,0,80,0) 58%); }
+.cat-card__body { position: relative; padding: 2.1rem 1.4rem 1.5rem; }
+.cat-card__icon { position: absolute; top: -27px; left: 1.4rem; width: 52px; height: 52px; border-radius: 13px; background: var(--card); border: 1px solid var(--card-border); box-shadow: var(--shadow); display: grid; place-items: center; }
 .cat-card__icon svg { width: 27px; height: 27px; stroke: var(--accent); fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 .cat-card h3 { font-size: 1.18rem; margin-bottom: 0.35rem; }
 .cat-card p { font-size: 0.88rem; color: var(--text-muted); }
@@ -341,6 +347,9 @@ body.dark .cta-band__box { background: var(--card); border: 1px solid var(--acce
 .hours { display: flex; flex-direction: column; gap: 0.35rem; margin-top: 0.2rem; }
 .hours div { display: flex; justify-content: space-between; font-size: 0.9rem; }
 .hours span { color: var(--text-muted); }
+.showcase { position: relative; border-radius: calc(var(--radius) + 4px); overflow: hidden; border: 1px solid var(--card-border); box-shadow: var(--shadow-hover); margin-bottom: 2.6rem; }
+.showcase img { width: 100%; height: clamp(260px, 42vw, 440px); object-fit: cover; object-position: center 40%; display: block; }
+.showcase figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 2rem 1.6rem 1.2rem; background: linear-gradient(to top, rgba(0,0,70,0.78), rgba(0,0,70,0)); color: #fff; font-family: var(--font-display); font-weight: 600; font-size: 1.05rem; }
 .map-wrap { border-radius: var(--radius); overflow: hidden; border: 1px solid var(--card-border); box-shadow: var(--shadow); }
 .map-wrap iframe { width: 100%; height: 380px; border: 0; display: block; }
 
