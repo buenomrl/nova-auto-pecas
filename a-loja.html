@@ -3,26 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>A loja — Nova Auto Peças | São José do Rio Pardo</title>
-  <meta name="description" content="Conheça a Nova Auto Peças: autopeças na Avenida Brasil, 100, Vila Brasil, São José do Rio Pardo-SP. Horário de funcionamento, localização e atendimento que entende de carro." />
-  <meta name="theme-color" content="#0C0E11" />
+  <title>A loja — Nova Automotiva | São José do Rio Pardo</title>
+  <meta name="description" content="Conheça a Nova Automotiva: autopeças na Avenida Brasil, 100, Vila Brasil, São José do Rio Pardo-SP. Horário de funcionamento, localização e atendimento que entende de carro." />
+  <meta name="theme-color" content="#0000B8" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/svg+xml" href="img/favicon.svg" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <script>
-    try { if (localStorage.getItem('nap-theme') === 'light' || /[?&]theme=light/.test(location.search)) document.body.classList.add('light'); } catch (e) {}
+    try { if (localStorage.getItem('nap-theme') === 'dark' || /[?&]theme=dark/.test(location.search)) document.body.classList.add('dark'); } catch (e) {}
   </script>
 
   <header class="nav" id="nav">
     <div class="nav__inner">
-      <a href="./" class="brand" aria-label="Nova Auto Peças — início">
-        <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 20 7.5v9L12 21 4 16.5v-9L12 3z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.6" fill="none" stroke="#fff" stroke-width="1.8"/></svg></span>
-        <span class="brand__word"><b>Nova Auto Peças</b><span>São José do Rio Pardo</span></span>
-      </a>
+      <a href="./" class="brand" aria-label="Nova Automotiva — início"><img src="img/logo-white.png" alt="Nova Automotiva" class="brand__logo brand__logo--dark" /><img src="img/logo.png" alt="Nova Automotiva" class="brand__logo brand__logo--light" /></a>
       <nav class="nav__links" id="navLinks">
         <a href="./">Início</a>
         <a href="catalogo">Catálogo</a>
@@ -45,9 +42,8 @@
 
   <!-- HERO CURTO -->
   <section class="hero hero--short">
-    <div class="hero__bg" aria-hidden="true"><div class="hero__grid"></div><div class="hero__glow"></div></div>
     <div class="hero__content">
-      <div class="hero__badge"><i></i>A loja</div>
+      <span class="hero__eyebrow"><i></i>A loja</span>
       <h1 class="hero__title">A autopeças <span class="hl">da cidade</span></h1>
       <p class="hero__sub">Na Avenida Brasil há anos, do lado de quem mantém o carro rodando: motorista, mecânico e oficina.</p>
     </div>
@@ -58,24 +54,20 @@
     <div class="container">
       <div class="split">
         <div>
-          <div class="section-tag">#NA·01 — Nossa história</div>
+          <div class="section-tag">Nossa história</div>
           <h2 style="font-family:var(--font-display);font-weight:700;font-size:clamp(1.7rem,3.4vw,2.5rem);line-height:1.1;margin-bottom:1rem;">Peça de verdade, <span class="hl">atendimento de verdade</span></h2>
-          <p style="color:var(--text-muted);margin-bottom:1rem;">A Nova Auto Peças nasceu pra ser o balcão de confiança de São José do Rio Pardo. Aqui ninguém empurra peça que não serve: a gente escuta o problema, identifica o item certo pro seu modelo e indica o que combina com o serviço.</p>
-          <p style="color:var(--text-muted);">Do óleo da troca à correia que não pode falhar, você encontra as linhas do dia a dia no estoque — e o que for mais específico, a gente providencia pela nossa rede de fornecedores. Tudo com marca de confiança e preço justo.</p>
+          <p style="color:var(--text-muted);margin-bottom:1rem;">A Nova Automotiva nasceu pra ser o balcão de confiança de São José do Rio Pardo. Aqui ninguém empurra peça que não serve: a gente escuta o problema, identifica o item certo pro seu modelo e indica o que combina com o serviço.</p>
+          <p style="color:var(--text-muted);">Do óleo ao filtro, da correia ao acessório, você encontra as linhas do dia a dia no estoque — e o que for mais específico, a gente providencia pela nossa rede de fornecedores. Tudo com marca de confiança e preço justo.</p>
           <div class="split__list">
-            <div class="split__item"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Gente que entende de carro</strong><span>Atende quem realmente conhece peça e mecânica.</span></div></div>
+            <div class="split__item"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Gente que entende de carro</strong><span>Atende quem realmente conhece peça e carro.</span></div></div>
             <div class="split__item"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Perto de você</strong><span>No centro de Rio Pardo, fácil de chegar e estacionar.</span></div></div>
             <div class="split__item"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Disque Peças</strong><span>Pediu pelo WhatsApp, a gente separa e você retira.</span></div></div>
           </div>
         </div>
-        <div class="split__media reveal">
-          <div class="gauge">
-            <svg viewBox="0 0 170 170" aria-hidden="true">
-              <circle class="gauge__track" cx="85" cy="85" r="75" stroke-dasharray="353 471"/>
-              <circle class="gauge__fill" cx="85" cy="85" r="75"/>
-            </svg>
-            <div class="gauge__center"><b>+30</b><span>Anos de estrada</span></div>
-          </div>
+        <div class="split__visual reveal">
+          <div class="big">+30</div>
+          <h3 style="margin-top:0;">anos atendendo a cidade</h3>
+          <p>Uma autopeças que virou referência em São José do Rio Pardo pela confiança, pelo preço justo e pelo atendimento de quem entende de carro.</p>
         </div>
       </div>
     </div>
@@ -85,7 +77,7 @@
   <section class="section">
     <div class="container">
       <div class="section-header reveal">
-        <div class="section-tag">#NA·02 — Onde e quando</div>
+        <div class="section-tag">Onde e quando</div>
         <div class="section-header__row">
           <h2>Passe no balcão <span class="hl">ou chame de onde estiver</span></h2>
           <p>Estamos na Avenida Brasil, 100, Vila Brasil. Confira o horário e venha tomar um café enquanto separa a peça.</p>
@@ -117,7 +109,7 @@
       </div>
 
       <div class="map-wrap reveal" style="margin-top:2rem;">
-        <iframe title="Mapa — Nova Auto Peças, Avenida Brasil 100, São José do Rio Pardo"
+        <iframe title="Mapa — Nova Automotiva, Avenida Brasil 100, São José do Rio Pardo"
           src="https://www.google.com/maps?q=Avenida+Brasil+100+Vila+Brasil+São+José+do+Rio+Pardo+SP&output=embed"
           loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
       </div>
@@ -128,7 +120,7 @@
   <section class="cta-band">
     <div class="container">
       <div class="cta-band__box reveal">
-        <h2>Vem pra Nova Auto Peças</h2>
+        <h2>Vem pra Nova Automotiva</h2>
         <p>Precisando de peça ou só de uma orientação sobre o que o carro precisa? A gente está no balcão e no WhatsApp.</p>
         <div class="cta-band__actions">
           <a href="https://wa.me/5519992363722?text=Ol%C3%A1!%20Quero%20falar%20com%20a%20Nova%20Auto%20Pe%C3%A7as." class="btn btn--wa btn--lg" target="_blank" rel="noopener">
@@ -148,7 +140,7 @@
         <div class="studio-strip__text">
           <span class="eyebrow">Site feito por</span>
           <strong>BRDev Studio</strong>
-          <p>Sites, aplicativos, design e vídeo para negócios que querem crescer. Este site é um modelo criado para a Nova Auto Peças.</p>
+          <p>Sites, aplicativos, design e vídeo para negócios que querem crescer. Este site é um modelo criado para a Nova Automotiva.</p>
         </div>
         <a class="studio-link" href="https://www.brdevstudio.com.br" target="_blank" rel="noopener">
           Conhecer o estúdio
@@ -163,10 +155,7 @@
     <div class="container">
       <div class="footer__inner">
         <div class="footer__brand">
-          <a href="./" class="brand" aria-label="Nova Auto Peças — início">
-            <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 20 7.5v9L12 21 4 16.5v-9L12 3z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.6" fill="none" stroke="#fff" stroke-width="1.8"/></svg></span>
-            <span class="brand__word"><b>Nova Auto Peças</b><span>São José do Rio Pardo</span></span>
-          </a>
+          <a href="./" class="brand" aria-label="Nova Automotiva — início"><img src="img/logo-white.png" alt="Nova Automotiva" class="brand__logo brand__logo--dark" /><img src="img/logo.png" alt="Nova Automotiva" class="brand__logo brand__logo--light" /></a>
           <p>A peça certa, na hora certa. Autopeças das principais marcas na Avenida Brasil, 100 — Vila Brasil, São José do Rio Pardo-SP.</p>
         </div>
         <div class="footer__links">
@@ -184,7 +173,7 @@
         </div>
       </div>
       <div class="footer__bottom">
-        <p>© <span id="year">2026</span> Nova Auto Peças. Todos os direitos reservados.</p>
+        <p>© <span id="year">2026</span> Nova Automotiva. Todos os direitos reservados.</p>
         <a href="https://www.brdevstudio.com.br" target="_blank" rel="noopener">Desenvolvido pela BRDev Studio</a>
       </div>
     </div>

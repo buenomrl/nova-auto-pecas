@@ -3,31 +3,29 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nova Auto Peças — A peça certa, na hora certa | São José do Rio Pardo</title>
-  <meta name="description" content="Autopeças em São José do Rio Pardo-SP. Peças de motor, freios, suspensão, elétrica e muito mais, das principais marcas. Peça pelo Disque Peças no WhatsApp e retire ou receba." />
-  <meta name="theme-color" content="#0C0E11" />
-  <meta property="og:title" content="Nova Auto Peças — A peça certa, na hora certa" />
-  <meta property="og:description" content="Autopeças das principais marcas em São José do Rio Pardo-SP. Disque Peças pelo WhatsApp." />
+  <title>Nova Automotiva — Pensou em Autopeças, pensou Nova! | São José do Rio Pardo</title>
+  <meta name="description" content="Autopeças e acessórios em São José do Rio Pardo-SP. Peças de motor, freios, suspensão, elétrica, filtros e acessórios das principais marcas. Peça pelo WhatsApp e retire ou receba." />
+  <meta name="theme-color" content="#0000B8" />
+  <meta property="og:title" content="Nova Automotiva — Pensou em Autopeças, pensou Nova!" />
+  <meta property="og:description" content="Autopeças e acessórios das principais marcas em São José do Rio Pardo-SP. Peça pelo WhatsApp." />
   <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/svg+xml" href="img/favicon.svg" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <script>
-    try { if (localStorage.getItem('nap-theme') === 'light' || /[?&]theme=light/.test(location.search)) document.body.classList.add('light'); } catch (e) {}
+    try { if (localStorage.getItem('nap-theme') === 'dark' || /[?&]theme=dark/.test(location.search)) document.body.classList.add('dark'); } catch (e) {}
   </script>
 
   <!-- NAV -->
   <header class="nav" id="nav">
     <div class="nav__inner">
-      <a href="./" class="brand" aria-label="Nova Auto Peças — início">
-        <span class="brand__mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M12 3 20 7.5v9L12 21 4 16.5v-9L12 3z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.6" fill="none" stroke="#fff" stroke-width="1.8"/></svg>
-        </span>
-        <span class="brand__word"><b>Nova Auto Peças</b><span>São José do Rio Pardo</span></span>
+      <a href="./" class="brand" aria-label="Nova Automotiva — início">
+        <img src="img/logo-white.png" alt="Nova Automotiva" class="brand__logo brand__logo--dark" />
+        <img src="img/logo.png" alt="Nova Automotiva" class="brand__logo brand__logo--light" />
       </a>
       <nav class="nav__links" id="navLinks">
         <a href="./" class="active">Início</a>
@@ -36,7 +34,7 @@
         <a href="contato">Contato</a>
         <a href="https://wa.me/5519992363722?text=Ol%C3%A1!%20Preciso%20de%20uma%20pe%C3%A7a." class="nav__cta" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2z"/></svg>
-          Disque Peças
+          Pedir peça
         </a>
       </nav>
       <div class="nav__controls">
@@ -51,61 +49,42 @@
 
   <!-- HERO -->
   <section class="hero">
-    <div class="hero__bg" aria-hidden="true">
-      <div class="hero__grid"></div>
-      <div class="hero__glow"></div>
-      <div class="hero__scan"></div>
-    </div>
     <div class="hero__content">
       <div class="hero__text">
-        <div class="hero__badge"><i></i>Balcão aberto · Disque Peças no WhatsApp</div>
-        <h1 class="hero__title">A peça certa,<br><span class="hl">na hora certa.</span></h1>
-        <p class="hero__sub">Autopeças das principais marcas em São José do Rio Pardo. Você diz o carro e a peça, a gente confere na hora e já separa — retire no balcão ou receba onde estiver.</p>
+        <span class="hero__eyebrow"><i></i>Autopeças &amp; acessórios · São José do Rio Pardo-SP</span>
+        <h1>Pensou em autopeças,<br><span class="hl">pensou Nova.</span></h1>
+        <p class="hero__sub">A peça e o acessório que o seu carro precisa, das principais marcas. Você manda o modelo no WhatsApp, a gente confere e separa — retire no balcão ou receba onde estiver.</p>
         <div class="hero__actions">
           <a href="https://wa.me/5519992363722?text=Ol%C3%A1!%20Preciso%20de%20uma%20pe%C3%A7a%20para%20o%20meu%20carro." class="btn btn--wa btn--lg" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 1.67c2.2 0 4.26.86 5.82 2.42a8.2 8.2 0 0 1 2.42 5.82c0 4.54-3.7 8.23-8.24 8.23a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.17 8.17 0 0 1-1.26-4.37c0-4.54 3.7-8.24 8.23-8.24z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2z"/></svg>
             Pedir no WhatsApp
           </a>
           <a href="catalogo" class="btn btn--ghost btn--lg">Ver catálogo</a>
         </div>
-        <div class="hero__stats">
-          <div class="stat"><strong>+30</strong><span>anos de estrada atendendo a cidade</span></div>
-          <div class="stat"><strong>8</strong><span>categorias de peças no balcão</span></div>
-          <div class="stat"><strong>1</strong><span>mensagem e a gente já confere</span></div>
+        <div class="hero__trust">
+          <div class="stat"><strong>+30</strong><span>anos atendendo a cidade</span></div>
+          <div class="stat"><strong>8</strong><span>categorias de peças e acessórios</span></div>
+          <div class="stat"><strong>WhatsApp</strong><span>peça sem sair de onde está</span></div>
         </div>
       </div>
 
-      <div class="hero__art" aria-hidden="true">
-        <div class="part-card part-card--1 reveal">
-          <div class="part-card__top"><span class="part-card__cat">Freios</span><span class="part-card__stock"><i></i>Em estoque</span></div>
-          <div class="part-card__icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg></div>
-          <h4>Pastilha de freio</h4>
-          <p>Dianteira · cerâmica</p>
-          <div class="part-card__sku">SKU NA·FR-2048 · marcas premium</div>
+      <aside class="brandpanel reveal" aria-hidden="true">
+        <span class="brandpanel__stripe"></span>
+        <img src="img/logo-white.png" alt="" class="brandpanel__logo" />
+        <div class="brandpanel__slogan">"Pensou em Autopeças, pensou Nova!"</div>
+        <div class="brandpanel__chips">
+          <span>Motor</span><span>Freios</span><span>Suspensão</span><span>Elétrica</span>
+          <span>Filtros</span><span>Óleos</span><span>Correias</span><span>Acessórios</span>
         </div>
-        <div class="part-card part-card--2 reveal">
-          <div class="part-card__top"><span class="part-card__cat">Motor</span><span class="part-card__stock"><i></i>Em estoque</span></div>
-          <div class="part-card__icon"><svg viewBox="0 0 24 24"><path d="M4 13v-2h2l2-3h5l2 3h3v4h-3l-2 3H8l-2-3H4z"/><path d="M9 8V5h4v3"/></svg></div>
-          <h4>Kit de correia dentada</h4>
-          <p>Com tensor e rolamento</p>
-          <div class="part-card__sku">SKU NA·MT-1177 · linha completa</div>
-        </div>
-        <div class="part-card part-card--3 reveal">
-          <div class="part-card__top"><span class="part-card__cat">Elétrica</span><span class="part-card__stock"><i></i>Em estoque</span></div>
-          <div class="part-card__icon"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></svg></div>
-          <h4>Bateria 60Ah</h4>
-          <p>Livre de manutenção</p>
-          <div class="part-card__sku">SKU NA·EL-0604 · garantia de fábrica</div>
-        </div>
-      </div>
+      </aside>
     </div>
   </section>
 
   <!-- MARQUEE -->
   <div class="marquee" aria-hidden="true">
     <div class="marquee__track">
-      <span>MOTOR <b>✦</b> FREIOS <b>✦</b> SUSPENSÃO <b>✦</b> ELÉTRICA <b>✦</b> FILTROS <b>✦</b> ÓLEOS E FLUIDOS <b>✦</b> CORREIAS <b>✦</b> EMBREAGEM <b>✦</b> ARREFECIMENTO <b>✦</b> ACESSÓRIOS <b>✦</b> </span>
-      <span>MOTOR <b>✦</b> FREIOS <b>✦</b> SUSPENSÃO <b>✦</b> ELÉTRICA <b>✦</b> FILTROS <b>✦</b> ÓLEOS E FLUIDOS <b>✦</b> CORREIAS <b>✦</b> EMBREAGEM <b>✦</b> ARREFECIMENTO <b>✦</b> ACESSÓRIOS <b>✦</b> </span>
+      <span>MOTOR <b>·</b> FREIOS <b>·</b> SUSPENSÃO <b>·</b> ELÉTRICA <b>·</b> FILTROS <b>·</b> ÓLEOS E FLUIDOS <b>·</b> CORREIAS <b>·</b> EMBREAGEM <b>·</b> ARREFECIMENTO <b>·</b> ACESSÓRIOS <b>·</b> </span>
+      <span>MOTOR <b>·</b> FREIOS <b>·</b> SUSPENSÃO <b>·</b> ELÉTRICA <b>·</b> FILTROS <b>·</b> ÓLEOS E FLUIDOS <b>·</b> CORREIAS <b>·</b> EMBREAGEM <b>·</b> ARREFECIMENTO <b>·</b> ACESSÓRIOS <b>·</b> </span>
     </div>
   </div>
 
@@ -113,60 +92,52 @@
   <section class="section" id="categorias">
     <div class="container">
       <div class="section-header reveal">
-        <div class="section-tag">#NA·01 — O que você encontra</div>
+        <div class="section-tag">Categorias</div>
         <div class="section-header__row">
-          <h2>Peça por peça, <span class="hl">do motor ao acabamento</span></h2>
-          <p>Trabalhamos com as linhas que mais saem no dia a dia do mecânico e do motorista. Não achou na lista? Chama no WhatsApp que a gente procura e providencia.</p>
+          <h2>Do motor ao acessório, <span class="hl">a gente tem</span></h2>
+          <p>As linhas que mais saem no dia a dia do motorista e do mecânico. Não achou na lista? Chama no WhatsApp que a gente procura e providencia.</p>
         </div>
       </div>
       <div class="cat-grid">
         <article class="cat-card reveal">
-          <span class="cat-card__code">01</span>
           <div class="cat-card__icon"><svg viewBox="0 0 24 24"><path d="M4 13v-2h2l2-3h5l2 3h3v4h-3l-2 3H8l-2-3H4z"/><path d="M9 8V5h4v3"/></svg></div>
           <h3>Motor</h3>
-          <p>Correias, juntas, bombas, velas, bicos e kits de retífica.</p>
+          <p>Correias, juntas, bombas, velas, bicos e kits.</p>
         </article>
         <article class="cat-card reveal">
-          <span class="cat-card__code">02</span>
           <div class="cat-card__icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg></div>
           <h3>Freios</h3>
-          <p>Pastilhas, discos, lonas, cilindros e fluido de freio.</p>
+          <p>Pastilhas, discos, lonas, cilindros e fluido.</p>
         </article>
         <article class="cat-card reveal">
-          <span class="cat-card__code">03</span>
           <div class="cat-card__icon"><svg viewBox="0 0 24 24"><path d="M12 3v6M12 15v6"/><circle cx="12" cy="12" r="3"/><path d="M5 7l2 2M17 15l2 2M5 17l2-2M17 9l2-2"/></svg></div>
           <h3>Suspensão</h3>
           <p>Amortecedores, molas, pivôs, bandejas e terminais.</p>
         </article>
         <article class="cat-card reveal">
-          <span class="cat-card__code">04</span>
           <div class="cat-card__icon"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></svg></div>
           <h3>Elétrica</h3>
-          <p>Baterias, alternadores, motores de partida, sensores e lâmpadas.</p>
+          <p>Baterias, alternadores, sensores e lâmpadas.</p>
         </article>
         <article class="cat-card reveal">
-          <span class="cat-card__code">05</span>
           <div class="cat-card__icon"><svg viewBox="0 0 24 24"><path d="M3 7h18l-2 4H5L3 7z"/><path d="M6 11v6a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-6"/></svg></div>
           <h3>Filtros</h3>
-          <p>Óleo, ar, combustível e cabine, para todas as linhas.</p>
+          <p>Óleo, ar, combustível e cabine.</p>
         </article>
         <article class="cat-card reveal">
-          <span class="cat-card__code">06</span>
           <div class="cat-card__icon"><svg viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13c0 2 2 3 2 3s2-1 2-3-2-4-2-4-2 2-2 4z"/></svg></div>
-          <h3>Óleos & fluidos</h3>
-          <p>Lubrificantes, aditivos, água do radiador e graxas.</p>
+          <h3>Óleos &amp; fluidos</h3>
+          <p>Lubrificantes, aditivos e fluidos.</p>
         </article>
         <article class="cat-card reveal">
-          <span class="cat-card__code">07</span>
           <div class="cat-card__icon"><svg viewBox="0 0 24 24"><circle cx="7" cy="12" r="3.5"/><circle cx="17" cy="12" r="3.5"/><path d="M7 8.5V5M17 8.5V5M4 14l-1 4M20 14l1 4"/></svg></div>
-          <h3>Correias & rolamentos</h3>
-          <p>Correias dentadas, do alternador, tensores e rolamentos.</p>
+          <h3>Correias</h3>
+          <p>Dentadas, do alternador, tensores e rolamentos.</p>
         </article>
         <article class="cat-card reveal">
-          <span class="cat-card__code">08</span>
           <div class="cat-card__icon"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="12" rx="2"/><path d="M7 7V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2M3 12h18"/></svg></div>
           <h3>Acessórios</h3>
-          <p>Palhetas, buzinas, aditivos, lâmpadas e itens de garagem.</p>
+          <p>Palhetas, buzinas, lâmpadas, aditivos e mais.</p>
         </article>
       </div>
     </div>
@@ -176,30 +147,27 @@
   <section class="section section--alt" id="diferenciais">
     <div class="container">
       <div class="section-header reveal">
-        <div class="section-tag">#NA·02 — Por que a Nova</div>
+        <div class="section-tag">Por que a Nova</div>
         <div class="section-header__row">
-          <h2>Mais que vender peça, <span class="hl">resolver o problema</span></h2>
-          <p>Quem atende entende de carro. Você não precisa saber o código da peça — descreve o que está acontecendo que a gente identifica o item certo pro seu modelo.</p>
+          <h2>Peça certa, <span class="hl">preço justo, sem enrolação</span></h2>
+          <p>Você não precisa saber o código da peça. Diz o modelo do carro e o que precisa que a gente encontra o item certo — pra comprar e levar.</p>
         </div>
       </div>
       <div class="cards-grid">
         <article class="feature-card reveal">
-          <div class="feature-card__num">#NA·02.1</div>
           <div class="feature-card__icon"><svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2z"/></svg></div>
-          <h3>Disque Peças</h3>
-          <p>Mandou o modelo do carro e a peça no WhatsApp? A gente confere a disponibilidade e o preço na hora, sem você sair da oficina ou de casa.</p>
+          <h3>Peça pelo WhatsApp</h3>
+          <p>Mandou o modelo do carro e a peça? A gente confere a disponibilidade e o preço na hora, sem você sair de onde está.</p>
         </article>
         <article class="feature-card reveal">
-          <div class="feature-card__num">#NA·02.2</div>
           <div class="feature-card__icon"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6l8-4z"/><path d="m9 12 2 2 4-4"/></svg></div>
           <h3>Marcas de confiança</h3>
-          <p>Trabalhamos com as principais marcas do mercado e as linhas originais. Peça com garantia, sem surpresa na hora de montar.</p>
+          <p>Trabalhamos com as principais marcas do mercado. Peça e acessório de qualidade, com procedência e garantia de fábrica.</p>
         </article>
         <article class="feature-card reveal">
-          <div class="feature-card__num">#NA·02.3</div>
           <div class="feature-card__icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg></div>
-          <h3>Atendimento que entende</h3>
-          <p>Balcão com gente que conhece carro de verdade. A gente ajuda a identificar a peça certa e indica o que combina com o serviço.</p>
+          <h3>Quem atende entende</h3>
+          <p>No balcão tem gente que conhece carro. A gente ajuda a achar a peça ou o acessório certo pro seu modelo — rápido e na medida.</p>
         </article>
       </div>
     </div>
@@ -209,67 +177,56 @@
   <section class="section" id="como-funciona">
     <div class="container">
       <div class="section-header reveal">
-        <div class="section-tag">#NA·03 — Disque Peças</div>
+        <div class="section-tag">Como pedir</div>
         <div class="section-header__row">
-          <h2>Da mensagem <span class="hl">ao carro rodando</span></h2>
-          <p>Quatro passos simples. Do jeito que a cidade já conhece, agora com a facilidade do WhatsApp.</p>
+          <h2>Em quatro passos, <span class="hl">peça na mão</span></h2>
+          <p>Simples como a cidade já conhece, agora com a facilidade do WhatsApp.</p>
         </div>
       </div>
       <div class="steps">
         <div class="step reveal">
-          <div class="step__n"><b>1</b>Chama</div>
+          <div class="step__n">1</div>
           <h3>Diga o carro e a peça</h3>
           <p>Marca, modelo, ano e o que você precisa. Pode mandar foto da peça antiga também.</p>
         </div>
         <div class="step reveal">
-          <div class="step__n"><b>2</b>Confere</div>
-          <h3>A gente localiza</h3>
+          <div class="step__n">2</div>
+          <h3>A gente confere</h3>
           <p>Verificamos disponibilidade, marca e preço — e confirmamos se é o item certo pro seu modelo.</p>
         </div>
         <div class="step reveal">
-          <div class="step__n"><b>3</b>Separa</div>
+          <div class="step__n">3</div>
           <h3>Reservamos pra você</h3>
-          <p>Peça separada e nota pronta. Sem fila, sem risco de alguém levar antes de você chegar.</p>
+          <p>Peça separada e nota pronta. Sem fila e sem risco de alguém levar antes de você chegar.</p>
         </div>
         <div class="step reveal">
-          <div class="step__n"><b>4</b>Pronto</div>
+          <div class="step__n">4</div>
           <h3>Retire ou receba</h3>
-          <p>Passa no balcão na Avenida Brasil ou combina a entrega. Seu carro volta pra estrada rápido.</p>
+          <p>Passa no balcão na Avenida Brasil ou combina a entrega. Prático do começo ao fim.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- SPLIT: AGILIDADE -->
+  <!-- SPLIT: DISQUE PEÇAS -->
   <section class="section section--alt">
     <div class="container">
       <div class="split">
-        <div class="split__media reveal">
-          <div class="gauge">
-            <svg viewBox="0 0 170 170" aria-hidden="true">
-              <circle class="gauge__track" cx="85" cy="85" r="75" stroke-dasharray="353 471"/>
-              <circle class="gauge__fill" cx="85" cy="85" r="75"/>
-            </svg>
-            <div class="gauge__center"><b>Ágil</b><span>Disponibilidade</span></div>
+        <div>
+          <div class="section-tag">Disque Peças</div>
+          <h2 style="font-size:clamp(1.9rem,3.8vw,2.7rem);margin-bottom:0.8rem;">Do seu celular <span class="hl">pro balcão</span></h2>
+          <p style="color:var(--text-muted);">O jeito mais rápido de resolver: manda a mensagem e a gente faz o resto. Você economiza tempo e não corre a cidade atrás de peça.</p>
+          <div class="split__list">
+            <div class="split__item"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Resposta na hora</strong><span>Sem esperar dias por um orçamento — a conferência é rápida.</span></div></div>
+            <div class="split__item"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Peças de maior saída em estoque</strong><span>O que mais sai fica no balcão, pronto pra retirada.</span></div></div>
+            <div class="split__item"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Procuramos o que falta</strong><span>Item mais específico? A gente aciona os fornecedores e providencia.</span></div></div>
           </div>
         </div>
-        <div>
-          <div class="section-tag">#NA·04 — Agilidade</div>
-          <h2 style="font-family:var(--font-display);font-weight:700;font-size:clamp(1.7rem,3.4vw,2.5rem);line-height:1.1;">Oficina parada é prejuízo. <span class="hl">A gente agiliza.</span></h2>
-          <div class="split__list">
-            <div class="split__item">
-              <svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
-              <div><strong>Resposta rápida no WhatsApp</strong><span>Você não espera dias por um orçamento — a conferência é na hora.</span></div>
-            </div>
-            <div class="split__item">
-              <svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
-              <div><strong>Estoque girando</strong><span>As peças de maior saída ficam no balcão, prontas pra retirada.</span></div>
-            </div>
-            <div class="split__item">
-              <svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
-              <div><strong>Procuramos o que falta</strong><span>Peça mais difícil? A gente aciona a rede de fornecedores e providencia.</span></div>
-            </div>
-          </div>
+        <div class="split__visual reveal">
+          <div class="big">1 msg</div>
+          <h3 style="margin-top:0;">e a peça já está sendo separada</h3>
+          <p>Manda o modelo do carro e o que precisa no nosso WhatsApp. A gente confere, reserva e te avisa — você só passa pra buscar ou recebe em casa.</p>
+          <a href="https://wa.me/5519992363722?text=Ol%C3%A1!%20Quero%20pedir%20uma%20pe%C3%A7a." class="btn btn--light" target="_blank" rel="noopener" style="margin-top:1.4rem;">Chamar agora</a>
         </div>
       </div>
     </div>
@@ -280,9 +237,9 @@
     <div class="container">
       <div class="trust-band__grid">
         <div class="trust-item reveal"><strong data-count="30" data-suffix="+">0</strong><span>anos atendendo São José do Rio Pardo</span></div>
-        <div class="trust-item reveal"><strong data-count="8">0</strong><span>categorias de peças no catálogo</span></div>
+        <div class="trust-item reveal"><strong data-count="8">0</strong><span>categorias de peças e acessórios</span></div>
         <div class="trust-item reveal"><strong data-count="100" data-suffix="%">0</strong><span>foco em marcas de confiança</span></div>
-        <div class="trust-item reveal"><strong>Disque<br>Peças</strong><span>seu pedido direto no WhatsApp</span></div>
+        <div class="trust-item reveal"><strong>Nova</strong><span>pensou em autopeças, pensou Nova</span></div>
       </div>
     </div>
   </section>
@@ -291,8 +248,8 @@
   <section class="section">
     <div class="container">
       <div class="section-header section-center reveal">
-        <div class="section-tag">#NA·05 — Quem já é cliente</div>
-        <h2>A confiança <span class="hl">de quem roda com a gente</span></h2>
+        <div class="section-tag">Quem compra com a gente</div>
+        <h2>A confiança <span class="hl">de quem roda por aqui</span></h2>
       </div>
       <div class="quotes">
         <blockquote class="quote reveal">
@@ -302,8 +259,8 @@
         </blockquote>
         <blockquote class="quote reveal">
           <div class="quote__stars">★★★★★</div>
-          <p>"Trabalho na oficina e compro bastante com eles. Atendimento rápido e sempre acham a peça certa pro serviço."</p>
-          <div class="quote__who"><span class="quote__av">J</span><div><b>Jô Mecânica</b><span>Oficina parceira</span></div></div>
+          <p>"Trabalho na oficina e compro bastante com eles. Atendimento rápido e sempre têm a peça certa pro serviço."</p>
+          <div class="quote__who"><span class="quote__av">J</span><div><b>Jô Mecânica</b><span>Oficina cliente</span></div></div>
         </blockquote>
         <blockquote class="quote reveal">
           <div class="quote__stars">★★★★★</div>
@@ -318,14 +275,14 @@
   <section class="cta-band">
     <div class="container">
       <div class="cta-band__box reveal">
-        <h2>Precisa de uma peça <span class="hl">agora?</span></h2>
-        <p>Chama a Nova Auto Peças no WhatsApp com o modelo do seu carro. A gente confere, separa e você retira ou recebe — sem complicação.</p>
+        <h2>Precisa de uma peça ou acessório?</h2>
+        <p>Chama a Nova Automotiva no WhatsApp com o modelo do seu carro. A gente confere, separa e você retira ou recebe — sem complicação.</p>
         <div class="cta-band__actions">
           <a href="https://wa.me/5519992363722?text=Ol%C3%A1!%20Preciso%20de%20uma%20pe%C3%A7a%20para%20o%20meu%20carro." class="btn btn--wa btn--lg" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2z"/></svg>
             Chamar no WhatsApp
           </a>
-          <a href="tel:+551936084620" class="btn btn--ghost btn--lg">Ligar (19) 3608-4620</a>
+          <a href="tel:+551936084620" class="btn btn--light btn--lg">Ligar (19) 3608-4620</a>
         </div>
       </div>
     </div>
@@ -338,7 +295,7 @@
         <div class="studio-strip__text">
           <span class="eyebrow">Site feito por</span>
           <strong>BRDev Studio</strong>
-          <p>Sites, aplicativos, design e vídeo para negócios que querem crescer. Este site é um modelo criado para a Nova Auto Peças.</p>
+          <p>Sites, aplicativos, design e vídeo para negócios que querem crescer. Este site é um modelo criado para a Nova Automotiva.</p>
         </div>
         <a class="studio-link" href="https://www.brdevstudio.com.br" target="_blank" rel="noopener">
           Conhecer o estúdio
@@ -353,18 +310,16 @@
     <div class="container">
       <div class="footer__inner">
         <div class="footer__brand">
-          <a href="./" class="brand" aria-label="Nova Auto Peças — início">
-            <span class="brand__mark" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M12 3 20 7.5v9L12 21 4 16.5v-9L12 3z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.6" fill="none" stroke="#fff" stroke-width="1.8"/></svg>
-            </span>
-            <span class="brand__word"><b>Nova Auto Peças</b><span>São José do Rio Pardo</span></span>
+          <a href="./" class="brand" aria-label="Nova Automotiva — início">
+            <img src="img/logo-white.png" alt="Nova Automotiva" class="brand__logo brand__logo--dark" />
+            <img src="img/logo.png" alt="Nova Automotiva" class="brand__logo brand__logo--light" />
           </a>
-          <p>A peça certa, na hora certa. Autopeças das principais marcas na Avenida Brasil, 100 — Vila Brasil, São José do Rio Pardo-SP.</p>
+          <p>Pensou em Autopeças, pensou Nova! Peças e acessórios das principais marcas na Avenida Brasil, 100 — Vila Brasil, São José do Rio Pardo-SP.</p>
         </div>
         <div class="footer__links">
           <h4>Navegação</h4>
           <a href="./">Início</a>
-          <a href="catalogo">Catálogo de peças</a>
+          <a href="catalogo">Catálogo</a>
           <a href="a-loja">A loja</a>
           <a href="contato">Contato</a>
         </div>
@@ -376,7 +331,7 @@
         </div>
       </div>
       <div class="footer__bottom">
-        <p>© <span id="year">2026</span> Nova Auto Peças. Todos os direitos reservados.</p>
+        <p>© <span id="year">2026</span> Nova Automotiva. Todos os direitos reservados.</p>
         <a href="https://www.brdevstudio.com.br" target="_blank" rel="noopener">Desenvolvido pela BRDev Studio</a>
       </div>
     </div>

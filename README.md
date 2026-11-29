@@ -1,6 +1,6 @@
-# Nova Auto Peças — site institucional
+# Nova Automotiva — site institucional
 
-Site estático (HTML + CSS + JS, sem build) para a **Nova Auto Peças**, autopeças em São José do Rio Pardo-SP. Criado como modelo de proposta pela [BRDev Studio](https://www.brdevstudio.com.br).
+Site estático (HTML + CSS + JS, sem build) para a **Nova Automotiva**, autopeças em São José do Rio Pardo-SP. Criado como modelo de proposta pela [BRDev Studio](https://www.brdevstudio.com.br).
 
 ## Páginas
 - `index.html` — Início (hero, categorias, diferenciais, Disque Peças, depoimentos)

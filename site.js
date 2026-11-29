@@ -1,4 +1,4 @@
-// Nova Auto Peças — site institucional.
+// Nova Automotiva — site institucional.
 // Sem dependências. Tudo progressivo (a página funciona sem JS).
 // Respeita prefers-reduced-motion e o modo ?flat (screenshots/testes).
 (function () {
@@ -12,8 +12,8 @@
   var themeToggle = document.getElementById('themeToggle');
   if (themeToggle) {
     themeToggle.addEventListener('click', function () {
-      var light = body.classList.toggle('light');
-      try { localStorage.setItem('nap-theme', light ? 'light' : 'dark'); } catch (e) {}
+      var dark = body.classList.toggle('dark');
+      try { localStorage.setItem('nap-theme', dark ? 'dark' : 'light'); } catch (e) {}
     });
   }
 
@@ -44,7 +44,7 @@
       var b = bold ? '*' : '';
       var veic = quoteForm.qveic ? quoteForm.qveic.value : '';
       var peca = quoteForm.qpeca ? quoteForm.qpeca.value : '';
-      return 'Olá, Nova Auto Peças! Me chamo ' + b + quoteForm.qname.value + b +
+      return 'Olá, Nova Automotiva! Me chamo ' + b + quoteForm.qname.value + b +
         (quoteForm.qwhats.value ? ' (' + quoteForm.qwhats.value + ')' : '') + '.\n' +
         (veic ? 'Veículo: ' + b + veic + b + '\n' : '') +
         (peca ? 'Peça que preciso: ' + b + peca + b + '\n' : '') +
